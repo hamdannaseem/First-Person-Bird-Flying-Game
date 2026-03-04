@@ -1,0 +1,8 @@
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/.utmp/RelWithDebInfo/o21644d2/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,23 @@
+# ninja log v5
+1	3223	1772571388997632939	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	3ed577bf50e6c877
+3796	3825	1772571389618155620	/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/o21644d2/obj/arm64-v8a/libgame.so	c33ec867e7da3344
+2318	2541	1772571388330212914	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	5f1ab1655738a188
+13	1953	1772571387734074406	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	6ec3a4290d3633ee
+10	2928	1772571388703959669	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	2c75553b50e094f
+5	2317	1772571388101167803	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	74c877aa5f96ea4a
+9	2131	1772571387906419488	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	74801650e9a29f25
+8	2367	1772571388131097789	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1973a79779718490
+2541	2657	1772571388438259275	/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/o21644d2/obj/arm64-v8a/libswappywrapper.so	14f155d6c79eb03b
+1964	3484	1772571389271756105	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	7d94b23e8bb226e9
+2131	3795	1772571389584388397	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d5baa07c64e1c7fa
+31	1976	1772586208652401974	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	6ec3a4290d3633ee
+23	2036	1772586208713725622	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	74c877aa5f96ea4a
+27	2235	1772586208917428286	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	74801650e9a29f25
+2236	2471	1772586209158394553	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	5f1ab1655738a188
+2471	2614	1772586209301392456	/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/o21644d2/obj/arm64-v8a/libswappywrapper.so	14f155d6c79eb03b
+26	2768	1772586209456799833	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1973a79779718490
+1977	3281	1772586209970902103	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	7d94b23e8bb226e9
+28	3351	1772586210037473375	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	2c75553b50e094f
+19	3452	1772586210139131740	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	3ed577bf50e6c877
+2036	3742	1772586210431088553	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d5baa07c64e1c7fa
+3743	3775	1772586210467375354	/home/captain/Storage/Backup/Documents/Unity/Projects/First Person Bird Flying Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/o21644d2/obj/arm64-v8a/libgame.so	c33ec867e7da3344
